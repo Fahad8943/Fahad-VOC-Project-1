@@ -1,0 +1,624 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Editkaro.in | Cyber-Next Post-Production Studio</title>
+  <meta name="description" content="Editkaro.in is a high-octane video editing agency delivering viral short-form reels, documentaries, and high-converting commercial ad edits.">
+
+  <!-- Favicon -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>⚡</text></svg>">
+
+  <!-- Google Fonts: Bricolage Grotesque & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="dark-theme">
+
+  <!-- Ambient Holographic Interactive Particle Canvas -->
+  <canvas id="ambient-canvas"></canvas>
+
+  <!-- Cyber Grid Backdrop -->
+  <div class="cyber-grid"></div>
+
+  <!-- Floating Capsule Navigation Header -->
+  <header class="capsule-header">
+    <nav class="capsule-nav" id="navbar">
+      <a href="#home" class="logo">
+        <span class="logo-symbol">⚡</span>
+        <span class="logo-title">EDITKARO<span class="cyan-dot">.IN</span></span>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="#home" class="nav-item active">Home</a></li>
+        <li><a href="#about" class="nav-item">About Us</a></li>
+        <li><a href="#services" class="nav-item">Capabilities</a></li>
+        <li><a href="#portfolio" class="nav-item">Work Showcase</a></li>
+        <li><a href="#process" class="nav-item">Process</a></li>
+        <li><a href="#reviews" class="nav-item">Reviews</a></li>
+        <li><a href="#contact" class="nav-item">Contact</a></li>
+      </ul>
+
+      <div class="nav-right-actions">
+        <button class="theme-toggle-btn" id="theme-toggle" title="Toggle Light/Dark Theme" aria-label="Toggle Theme Mode">
+          <svg class="sun-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+          <svg class="moon-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+
+        <a href="#contact" class="btn btn-cyan btn-sm">Book Studio</a>
+
+        <button class="hamburger-menu" aria-label="Toggle Mobile Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO SECTION: Kinetic Headline + Dual Reel Mockup Player -->
+    <section class="cyber-hero" id="home">
+      <div class="container">
+        
+        <div class="hero-top-tag reveal-on-scroll">
+          <span class="live-pulse"></span>
+          NEXT-GEN POST-PRODUCTION STUDIO • 48-HOUR TURNAROUND
+        </div>
+
+        <h1 class="hero-headline reveal-on-scroll">
+          WE ENGINEER <span class="cyan-gradient-text">VIRAL RETENTION</span> FOR BRANDS & CREATORS
+        </h1>
+
+        <p class="hero-subline reveal-on-scroll">
+          Editkaro.in crafts high-energy short-form Reels, cinematic YouTube masterclasses, and high-converting eCommerce ads designed to dominate digital feeds.
+        </p>
+
+        <div class="hero-cta-buttons reveal-on-scroll">
+          <a href="#portfolio" class="btn btn-cyan">
+            <span>Watch Live Showcase</span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+          <a href="#contact" class="btn btn-glass">
+            <span>Contact Studio Desk</span>
+          </a>
+        </div>
+
+        <!-- DUAL REEL MOCKUP SHOWCASE DISPLAY -->
+        <div class="hero-showcase-stage reveal-on-scroll">
+          
+          <!-- Mockup 1: Vertical 9:16 Reel Player Frame -->
+          <div class="reel-frame vertical-frame tilt-card" data-video="https://www.youtube.com/watch?v=ZD7OYFFamKo" data-title="3 Video Editing Tips for Viral Shorts & Reels" data-desc="Retention-engineered short-form edit with kinetic captions and sound design.">
+            <img src="assets/images/shortform_thumb.jpg" alt="Viral Reel Showcase">
+            <div class="frame-overlay">
+              <span class="frame-tag">9:16 REEL</span>
+              <div class="frame-play-icon">▶</div>
+              <p class="frame-title">3 Video Editing Tips for Viral Shorts & Reels</p>
+            </div>
+          </div>
+
+          <!-- Mockup 2: Widescreen 16:9 Player Frame -->
+          <div class="reel-frame widescreen-frame tilt-card" data-video="https://www.youtube.com/watch?v=fY90vmW3FTg" data-title="$100K/Month Agency Blueprint" data-desc="Complete masterclass podcast edit with multi-cam switching and graphics.">
+            <img src="assets/images/hero_bg.jpg" alt="YouTube Masterclass Showcase">
+            <div class="frame-overlay">
+              <span class="frame-tag">16:9 MASTERCLASS</span>
+              <div class="frame-play-icon">▶</div>
+              <p class="frame-title">$100K Masterclass Blueprint</p>
+            </div>
+          </div>
+
+          <!-- Mockup 3: Vertical 9:16 Sports Edit Frame -->
+          <div class="reel-frame vertical-frame tilt-card" data-video="https://www.youtube.com/watch?v=1nNt4BN85t4" data-title="Champions League Speed Ramp Edit" data-desc="Speed ramping edit with stadium acoustics and optical flow.">
+            <img src="assets/images/football_thumb.jpg" alt="Football Edit Showcase">
+            <div class="frame-overlay">
+              <span class="frame-tag">9:16 SPEED RAMP</span>
+              <div class="frame-play-icon">▶</div>
+              <p class="frame-title">Champions League Speed Ramp</p>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- SECTION 2: Kinetic Metric Ticker Ribbon -->
+    <div class="metric-ribbon">
+      <div class="ribbon-track">
+        <div class="ribbon-item">
+          <span class="ribbon-num" data-target="50" data-suffix="M+">0</span>
+          <span class="ribbon-label">ORGANIC VIEWS</span>
+        </div>
+        <div class="ribbon-sep">///</div>
+        <div class="ribbon-item">
+          <span class="ribbon-num" data-target="500" data-suffix="+">0</span>
+          <span class="ribbon-label">VIDEOS EDITED</span>
+        </div>
+        <div class="ribbon-sep">///</div>
+        <div class="ribbon-item">
+          <span class="ribbon-num" data-target="120" data-suffix="+">0</span>
+          <span class="ribbon-label">HAPPY CLIENTS</span>
+        </div>
+        <div class="ribbon-sep">///</div>
+        <div class="ribbon-item">
+          <span class="ribbon-num" data-target="99.8" data-suffix="%">0</span>
+          <span class="ribbon-label">ON-TIME DELIVERY</span>
+        </div>
+        <div class="ribbon-sep">///</div>
+      </div>
+    </div>
+
+    <!-- SECTION 3: About Us Studio Story & Visual Suite Showcase -->
+    <section class="about-section" id="about">
+      <div class="container">
+        
+        <div class="about-grid">
+          
+          <!-- Left Column: Story & Philosophy -->
+          <div class="about-left reveal-on-scroll">
+            <span class="section-num">01. ABOUT EDITKARO.IN</span>
+            <h2 class="about-title">WE ARE CREATIVE STORYTELLERS & POST-PRODUCTION SPECIALISTS</h2>
+            <p class="about-desc">
+              Founded with a singular mission: to eliminate low-retention video content and help creators & brands build massive digital authority.
+            </p>
+            <p class="about-desc-sub">
+              Our team combines Hollywood-grade DaVinci Resolve colorists, After Effects motion animators, and sound designers to deliver content engineered for viral reach.
+            </p>
+
+            <div class="about-highlights">
+              <div class="about-check">
+                <span class="check-icon">✓</span>
+                <div>
+                  <strong>Dedicated Senior Video Editor</strong>
+                  <p>Assigned directly to your brand for consistent style & tone.</p>
+                </div>
+              </div>
+              <div class="about-check">
+                <span class="check-icon">✓</span>
+                <div>
+                  <strong>48-Hour Turnaround Guarantee</strong>
+                  <p>Rapid delivery cycles keeping your publishing schedule on track.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Vibrant Interactive Studio Suite Box (FIXED - NO BLACK CONTAINER) -->
+          <div class="about-right reveal-on-scroll">
+            <div class="studio-suite-card tilt-card">
+              
+              <!-- Suite Card Header -->
+              <div class="suite-card-top">
+                <div class="suite-badge">
+                  <span class="pulse-cyan"></span>
+                  LIVE STUDIO SUITE 01
+                </div>
+                <span class="suite-version">RESOLVE 19 PRO</span>
+              </div>
+
+              <!-- Suite Feature Showcase Grid -->
+              <div class="suite-feature-grid">
+                
+                <div class="suite-box">
+                  <span class="suite-box-icon">🎨</span>
+                  <h4>DaVinci Resolve</h4>
+                  <small>LOG Rec.709 Color Grade</small>
+                </div>
+
+                <div class="suite-box">
+                  <span class="suite-box-icon">✨</span>
+                  <h4>After Effects</h4>
+                  <small>Kinetic VFX & Motion FX</small>
+                </div>
+
+                <div class="suite-box">
+                  <span class="suite-box-icon">🔊</span>
+                  <h4>Sound Design</h4>
+                  <small>Spatial Audio & Risers</small>
+                </div>
+
+                <div class="suite-box">
+                  <span class="suite-box-icon">⚡</span>
+                  <h4>Speed Ramping</h4>
+                  <small>Optical Flow FX</small>
+                </div>
+
+              </div>
+
+              <!-- Live Render Banner Inside Suite -->
+              <div class="suite-render-bar">
+                <div class="render-info">
+                  <span>Rendering 4K 60FPS Timeline...</span>
+                  <span class="cyan-gradient-text font-bold">100% Complete</span>
+                </div>
+                <div class="render-progress-track">
+                  <div class="render-progress-fill"></div>
+                </div>
+              </div>
+
+              <!-- Software Tech Stack Pills -->
+              <div class="suite-tech-pills">
+                <span>✦ Premiere Pro</span>
+                <span>✦ DaVinci Resolve</span>
+                <span>✦ After Effects</span>
+                <span>✦ Blender 3D</span>
+              </div>
+
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- SECTION 4: Interactive Capability Accordion Slats -->
+    <section class="slats-section" id="services">
+      <div class="container">
+        
+        <div class="section-label-bar reveal-on-scroll">
+          <span class="section-num">02. CAPABILITIES</span>
+          <h2>FULL-STACK POST-PRODUCTION</h2>
+        </div>
+
+        <div class="slats-wrapper reveal-on-scroll">
+          
+          <!-- Slat 1 -->
+          <div class="slat-item active">
+            <div class="slat-header">
+              <span class="slat-index">01</span>
+              <h3 class="slat-name">Short & Long Form Video Editing</h3>
+              <span class="slat-arrow">↘</span>
+            </div>
+            <div class="slat-body">
+              <p>Reels, Shorts, TikToks, and YouTube podcasts engineered with 3-second pattern interrupts, kinetic subtitles, and sound risers.</p>
+              <div class="slat-pills">
+                <span>Kinetic Captions</span>
+                <span>Multi-Cam Switching</span>
+                <span>Audio Mastering</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Slat 2 -->
+          <div class="slat-item">
+            <div class="slat-header">
+              <span class="slat-index">02</span>
+              <h3 class="slat-name">Social Media Growth Marketing</h3>
+              <span class="slat-arrow">↘</span>
+            </div>
+            <div class="slat-body">
+              <p>Data-backed growth strategies, thumbnail split testing, and algorithm optimization to turn casual viewers into loyal subscribers.</p>
+              <div class="slat-pills">
+                <span>Algorithm SEO</span>
+                <span>Distribution Strategy</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Slat 3 -->
+          <div class="slat-item">
+            <div class="slat-header">
+              <span class="slat-index">03</span>
+              <h3 class="slat-name">Brand & eCommerce Video Ads</h3>
+              <span class="slat-arrow">↘</span>
+            </div>
+            <div class="slat-body">
+              <p>High-converting video ad creatives crafted specifically for Meta Ads, TikTok Spark Ads, and Google Video campaigns.</p>
+              <div class="slat-pills">
+                <span>UGC Scripting</span>
+                <span>Hook Variations</span>
+                <span>High CTR Framing</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Slat 4 -->
+          <div class="slat-item">
+            <div class="slat-header">
+              <span class="slat-index">04</span>
+              <h3 class="slat-name">DaVinci Resolve Color Grading</h3>
+              <span class="slat-arrow">↘</span>
+            </div>
+            <div class="slat-body">
+              <p>Professional LOG to Rec.709 conversion, custom filmic LUT development, and anamorphic skin tone balancing.</p>
+              <div class="slat-pills">
+                <span>LOG Conversion</span>
+                <span>Custom LUTs</span>
+                <span>Skin Tone Tuning</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Slat 5 -->
+          <div class="slat-item">
+            <div class="slat-header">
+              <span class="slat-index">05</span>
+              <h3 class="slat-name">2D/3D Motion Graphics & VFX</h3>
+              <span class="slat-arrow">↘</span>
+            </div>
+            <div class="slat-body">
+              <p>Kinetic After Effects element design, glowing HUD callouts, complex rotoscoping, and 3D product render sequences.</p>
+              <div class="slat-pills">
+                <span>3D Animation</span>
+                <span>Rotoscoping</span>
+                <span>HUD Callouts</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Slat 6 -->
+          <div class="slat-item">
+            <div class="slat-header">
+              <span class="slat-index">06</span>
+              <h3 class="slat-name">Viral Content Strategy & Scripting</h3>
+              <span class="slat-arrow">↘</span>
+            </div>
+            <div class="slat-body">
+              <p>3-Second hook writing, audience avatar research, and storytelling structure engineered for high watch-time metrics.</p>
+              <div class="slat-pills">
+                <span>Hook Engineering</span>
+                <span>Pacing Strategy</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- SECTION 5: Portfolio Masonry Wall with Category Filters -->
+    <section class="masonry-section" id="portfolio">
+      <div class="container">
+        
+        <div class="section-label-bar reveal-on-scroll">
+          <span class="section-num">03. WORK SHOWCASE</span>
+          <h2>FEATURED VIDEO EDITS</h2>
+        </div>
+
+        <!-- Segmented Filter Tabs with Pill Counters -->
+        <div class="segmented-filters reveal-on-scroll">
+          <button class="seg-btn active" data-filter="all">ALL WORKS <span class="badge-count">9</span></button>
+          <button class="seg-btn" data-filter="short-form">REELS <span class="badge-count">1</span></button>
+          <button class="seg-btn" data-filter="long-form">PODCASTS <span class="badge-count">1</span></button>
+          <button class="seg-btn" data-filter="gaming">GAMING <span class="badge-count">1</span></button>
+          <button class="seg-btn" data-filter="football">FOOTBALL <span class="badge-count">1</span></button>
+          <button class="seg-btn" data-filter="ecommerce">ECOM ADS <span class="badge-count">1</span></button>
+          <button class="seg-btn" data-filter="documentary">DOCUMENTARY <span class="badge-count">1</span></button>
+          <button class="seg-btn" data-filter="color-grade">COLOR GRADE <span class="badge-count">1</span></button>
+          <button class="seg-btn" data-filter="anime">ANIME <span class="badge-count">1</span></button>
+          <button class="seg-btn" data-filter="ads">ADS <span class="badge-count">1</span></button>
+        </div>
+
+        <!-- Masonry Cards Container -->
+        <div class="masonry-grid reveal-on-scroll"></div>
+
+      </div>
+    </section>
+
+    <!-- SECTION 6: Studio Process Track -->
+    <section class="process-section" id="process">
+      <div class="container">
+        
+        <div class="section-label-bar reveal-on-scroll">
+          <span class="section-num">04. WORKFLOW</span>
+          <h2>4-STEP PRODUCTION PIPELINE</h2>
+        </div>
+
+        <div class="process-cards-grid reveal-on-scroll">
+          <div class="process-card tilt-card">
+            <span class="process-step">STEP 01</span>
+            <h4>Briefing & Upload</h4>
+            <p>Send raw footage links via cloud storage along with style guidelines.</p>
+          </div>
+          <div class="process-card tilt-card">
+            <span class="process-step">STEP 02</span>
+            <h4>Assembly & Motion FX</h4>
+            <p>Pacing cuts, kinetic subtitles, and pattern interrupt animation layering.</p>
+          </div>
+          <div class="process-card tilt-card">
+            <span class="process-step">STEP 03</span>
+            <h4>DaVinci Color Grade</h4>
+            <p>Filmic Rec.709 color correction and audio sound riser mastering.</p>
+          </div>
+          <div class="process-card tilt-card">
+            <span class="process-step">STEP 04</span>
+            <h4>4K Delivery</h4>
+            <p>Polished high-bitrate video delivery within 48 hours.</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- SECTION 7: Testimonials Quote Slider -->
+    <section class="reviews-section" id="reviews">
+      <div class="container">
+        
+        <div class="section-label-bar reveal-on-scroll">
+          <span class="section-num">05. CLIENT REVIEWS</span>
+          <h2>WHAT CREATORS SAY</h2>
+        </div>
+
+        <div class="reviews-grid reveal-on-scroll">
+          
+          <div class="review-box tilt-card">
+            <div class="review-score">★★★★★</div>
+            <p>"Editkaro.in transformed our YouTube channel. Our average watch time jumped by 40% after they took over our video editing!"</p>
+            <div class="reviewer">
+              <span class="reviewer-avatar">A</span>
+              <div>
+                <h5>Alex Rivera</h5>
+                <small>Tech Creator (850K Subs)</small>
+              </div>
+            </div>
+          </div>
+
+          <div class="review-box tilt-card">
+            <div class="review-score">★★★★★</div>
+            <p>"The eCommerce ads produced by Editkaro lowered our Customer Acquisition Cost (CAC) by half on Meta ads. Absolute legends."</p>
+            <div class="reviewer">
+              <span class="reviewer-avatar">S</span>
+              <div>
+                <h5>Sarah Chen</h5>
+                <small>Founder, Lumina Apparel</small>
+              </div>
+            </div>
+          </div>
+
+          <div class="review-box tilt-card">
+            <div class="review-score">★★★★★</div>
+            <p>"Their short-form reels editing is unmatched. Clean graphics, perfect sound design, and super fast 48-hour delivery!"</p>
+            <div class="reviewer">
+              <span class="reviewer-avatar">M</span>
+              <div>
+                <h5>Marcus Vance</h5>
+                <small>Fitness Influencer</small>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- SECTION 8: Cyber Terminal Contact Desk -->
+    <section class="contact-section" id="contact">
+      <div class="container">
+        
+        <div class="contact-terminal reveal-on-scroll">
+          
+          <div class="terminal-left">
+            <span class="terminal-tag">// READY TO START?</span>
+            <h2 class="terminal-title">LET'S BUILD YOUR NEXT VIRAL VIDEO</h2>
+            <p class="terminal-sub">Send us your project brief or inquiry. Our studio desk will respond within 2 hours.</p>
+            
+            <div class="terminal-email">
+              <span class="email-label">DIRECT EMAIL</span>
+              <a href="mailto:hello@editkaro.in">hello@editkaro.in</a>
+            </div>
+
+            <div class="social-bar">
+              <a href="https://instagram.com" target="_blank" class="social-link" aria-label="Instagram">INSTAGRAM ↗</a>
+            </div>
+          </div>
+
+          <div class="terminal-right">
+            <form id="agency-contact-form">
+              <div class="input-row">
+                <label for="client-name">FULL NAME *</label>
+                <input type="text" id="client-name" class="cyber-input" placeholder="e.g. Alex Smith" required>
+              </div>
+
+              <div class="input-row">
+                <label for="client-email">EMAIL ADDRESS *</label>
+                <input type="email" id="client-email" class="cyber-input" placeholder="alex@brand.com" required>
+              </div>
+
+              <div class="input-row">
+                <label for="service-needed">SERVICE REQUIRED</label>
+                <select id="service-needed" class="cyber-select">
+                  <option value="short-form">Short-form Video Editing (Reels/Shorts)</option>
+                  <option value="long-form">Long-form Video Editing (YouTube/Podcasts)</option>
+                  <option value="ads">Brand & eCommerce Video Ads</option>
+                  <option value="color-grading">Color Grading & Post-Production</option>
+                  <option value="social-marketing">Complete Social Media Management</option>
+                </select>
+              </div>
+
+              <div class="input-row">
+                <label for="client-message">PROJECT BRIEF *</label>
+                <textarea id="client-message" class="cyber-textarea" placeholder="Tell us about your brand, video editing requirements..." required></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-cyan btn-full">
+                <span>SEND INQUIRY</span>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+              </button>
+
+              <div class="form-toast" id="form-toast"></div>
+            </form>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- Video Lightbox Modal Player -->
+  <div class="lightbox-modal" id="lightbox-modal" role="dialog" aria-modal="true" aria-label="Video Preview Player">
+    <div class="lightbox-container">
+      <button class="lightbox-close-btn" aria-label="Close Preview">&times;</button>
+      <div class="lightbox-video-wrapper"></div>
+      <div class="lightbox-info">
+        <div class="lightbox-info-main">
+          <h3 class="lightbox-title">Video Preview</h3>
+          <p class="lightbox-desc">Editkaro.in Video Portfolio Project</p>
+        </div>
+        <a href="#contact" class="btn btn-cyan btn-sm" onclick="document.getElementById('lightbox-modal').classList.remove('active')">Hire Us For This Style</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="cyber-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="#home" class="logo">
+            <span class="logo-symbol">⚡</span>
+            <span class="logo-title">EDITKARO<span class="cyan-dot">.IN</span></span>
+          </a>
+          <p>Next-generation post-production studio empowering content creators & global brands.</p>
+        </div>
+
+        <div class="footer-links-grid">
+          <div>
+            <h4>NAVIGATION</h4>
+            <ul>
+              <li><a href="#home">Home</a></li>
+              <li><a href="#about">About Us</a></li>
+              <li><a href="#services">Capabilities</a></li>
+              <li><a href="#portfolio">Showcase</a></li>
+              <li><a href="#process">Process</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4>SERVICES</h4>
+            <ul>
+              <li><a href="#services">Video Editing</a></li>
+              <li><a href="#services">Social Marketing</a></li>
+              <li><a href="#services">Color Grading</a></li>
+              <li><a href="#services">Motion FX</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4>CONNECT</h4>
+            <ul>
+              <li><a href="mailto:hello@editkaro.in">hello@editkaro.in</a></li>
+              <li><a href="https://instagram.com" target="_blank">Instagram</a></li>
+              <li><a href="#contact">Schedule Call</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Editkaro.in Studio. All Rights Reserved.</p>
+        <p>Engineered with high-velocity creative passion.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Scroll To Top Button -->
+  <button class="back-to-top" aria-label="Back to top">↑</button>
+
+  <!-- JavaScript -->
+  <script src="js/main.js"></script>
+</body>
+</html>
